@@ -3,7 +3,7 @@ terraform {
   required_version = "1.14.6"
   required_providers {
     dynatrace = {
-      version = "1.21.0"
+      version = "1.109.0"
       source  = "dynatrace-oss/dynatrace"
     }
   }
