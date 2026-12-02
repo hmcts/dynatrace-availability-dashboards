@@ -1,6 +1,6 @@
 terraform {
   backend "azurerm" {}
-  required_version = "1.14.6"
+  required_version = "1.17.3"
   required_providers {
     dynatrace = {
       version = "1.21.0"
