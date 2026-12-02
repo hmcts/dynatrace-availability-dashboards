@@ -72,3 +72,8 @@ variable "auto_window_end_date" {
   default     = "2030-01-01"
   description = "This is the date that the cluster-shutdown maintenance window (stopped alerting) should end"
 }
+variable "slo_imports" {
+  type        = map(string)
+  default     = {}
+  description = "Existing Dynatrace SLOs to import into state, keyed by management zone name with the SLO ID as the value. Only set in an environment's tfvars to adopt SLOs that exist in Dynatrace but are missing from state."
+}
