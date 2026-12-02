@@ -25,5 +25,5 @@ jobs:
           terraform_version: 1.14.6
           terraform_wrapper: false
       - uses: pre-commit/action@v3.0.1
-      - uses: pre-commit-ci/lite-action@v1.0.2
+      - uses: pre-commit-ci/lite-action@v1.2.0
         if: always()
