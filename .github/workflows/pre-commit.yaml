@@ -20,7 +20,7 @@ jobs:
         with:
           go-version: '^1.13.1'
       - run: go install github.com/terraform-docs/terraform-docs@v0.16.0
-      - uses: hashicorp/setup-terraform@v3
+      - uses: hashicorp/setup-terraform@v4
         with:
           terraform_version: 1.14.6
           terraform_wrapper: false
